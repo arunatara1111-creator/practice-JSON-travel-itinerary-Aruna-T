@@ -1,0 +1,42 @@
+{
+    "tripName": "Incredible India Adventure 2026",
+    "traveler": {
+        "name": "Aruna Tara",
+        "contact": {
+            "email": "arunatara@gmail.com",
+            "phone": "+1-623-123-4567"
+        }
+    },
+    "destinations": [
+        {
+            "location": "New Delhi, India",
+            "arrivalDate": "2026-08-10",
+            "departureDate": "2026-08-14",
+            "activities": [
+                {
+                    "title": "Visit the Taj Mahal",
+                    "time": "9:00 AM"
+                },
+                {
+                    "title": "Explore Red Fort",
+                    "time": "2:00 PM"
+                }
+            ]
+        },
+        {
+            "location": "Jaipur, India",
+            "arrivalDate": "2026-08-15",
+            "departureDate": "2026-08-19",
+            "activities": [
+                {
+                    "title": "Tour Amber Fort",
+                    "time": "10:30 AM"
+                },
+                {
+                    "title": "Visit Hawa Mahal",
+                    "time": "3:30 PM"
+                }
+            ]
+        }
+    ]
+}
