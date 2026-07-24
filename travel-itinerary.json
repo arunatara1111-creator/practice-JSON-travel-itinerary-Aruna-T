@@ -12,6 +12,10 @@
             "location": "New Delhi, India",
             "arrivalDate": "2026-08-10",
             "departureDate": "2026-08-14",
+            "transportation": {
+                "mode": "Catapult",
+                "cost": 90
+            },
             "activities": [
                 {
                     "title": "Visit the Taj Mahal",
@@ -27,6 +31,10 @@
             "location": "Jaipur, India",
             "arrivalDate": "2026-08-15",
             "departureDate": "2026-08-19",
+            "transportation": {
+                "mode": "flight",
+                "cost": 600000
+            },
             "activities": [
                 {
                     "title": "Tour Amber Fort",
@@ -34,6 +42,25 @@
                 },
                 {
                     "title": "Visit Hawa Mahal",
+                    "time": "3:30 PM"
+                }
+            ]
+        },
+        {
+            "location": "St. Louis, United States",
+            "arrivalDate": "2026-07-01",
+            "departureDate": "2026-07-03",
+            "transportation": {
+                "mode": "train",
+                "cost": 20000
+            },
+            "activities": [
+                {
+                    "title": "Eat Copious Amounts of Imo's Pizza",
+                    "time": "9:30 PM"
+                },
+                {
+                    "title": "Run a 10K Race at Grant's Farm Trail",
                     "time": "3:30 PM"
                 }
             ]
